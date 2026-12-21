@@ -121,10 +121,7 @@ Set-Location D:\Kenpath-Sweety\server
 npm run seed
 ```
 
-After running the command, fill in these placeholders with the demo credentials:
-
-- Demo email: `[FILL IN DEMO EMAIL]`
-- Demo password: `[FILL IN DEMO PASSWORD]`
+After running the seed command, use the demo credentials listed in Section 11 to log in.
 
 ## 8. Running the Application
 
