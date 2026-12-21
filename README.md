@@ -175,3 +175,17 @@ The current backend test suite passes all 25 tests.
 
 - Email: sweety.demo@example.test
 - Password: SweetyDemo2026!
+
+## 12. Notes
+
+### Assumptions
+
+- Date validation uses the Node.js UTC date, while monthly reports and seed dates use PostgreSQL `CURRENT_DATE`; deployment assumes these calendar dates are aligned.
+
+### Future Improvements
+
+Potential improvements not currently implemented:
+
+- Add PostgreSQL integration tests for date-boundary and duplicate-submission cases.
+- Introduce database migrations to track schema changes.
+- Add glucose trend charts to the reports page.
